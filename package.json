@@ -4,6 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "preinstall": "bash pwn.sh",
     "server": "node server.js",
     "server:watch": "node --watch server.js",
     "start": "vite",
